@@ -1,0 +1,19 @@
+# Dependencies and lockfiles (pnpm / npm)
+node_modules/
+pnpm-lock.yaml
+.pnpm-store/
+
+# Astro build output and cache
+dist/
+.astro/
+
+# Agent skills and lockfiles (prevents modifying third-party files or altering hashes)
+.agents/
+.claude/
+skill-lock.json
+skills-lock.json
+
+# Common environment and coverage artifacts
+coverage/
+.env
+.env.*
